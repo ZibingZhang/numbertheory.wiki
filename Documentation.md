@@ -1,5 +1,5 @@
 # Documentation
-A quick note, the set of _natural numbers_ does not include the number 0.
+A quick note, we define the set of _natural numbers_ to be equivalent to the set of positive integers.
 
 ### Basic Functions
 - [Greatest Common Denominator](#gcda-b)
