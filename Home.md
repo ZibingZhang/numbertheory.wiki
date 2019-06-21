@@ -2,4 +2,4 @@
 Welcome to the numtheory wiki!
 
 ## Documentation
-- [Documentation](https://www.google.com)
+- [Documentation](https://github.com/ZibingZhang/numtheory/wiki/Documentation)
