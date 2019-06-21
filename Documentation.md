@@ -13,8 +13,10 @@ A quick note, the set of _natural numbers_ does not include the number 0.
 - [Linear Congruence](#lin_congruencea-b-m)
 - [Chinese Remainder Theorem](#chinese_remainderlin_cons)
 - [Inverse Modulo m](#inva-m)
-### Other
+### Divisors
 - [Prime Factors](#prime_factorsnat)
+- [Positive Divisors](#divisorsn)
+- [Sum of Positive Divisors Function](#sum_divisorsn-x)
 
 
 
@@ -89,9 +91,22 @@ Returns the inverse of ```a``` modulo ```m```.
 
 
 
-## Other
+## Divisors
 #### ```prime_factors(nat)```
 Parameters
 - ```nat``` : Natural number
 
-Returns a list of tuples, ```(p_i, e_i)```, such that ```n = Σ (p_i)^(e_i)```, and the tuples are ordered with the primes ```p_i``` in increasing order.
+Returns a list of tuples, ```(p_i, e_i)```, such that ```n = Π (p_i)^(e_i)```, and the tuples are ordered with the primes ```p_i``` in increasing order.
+
+#### ```divisors(n)```
+Parameters
+- ```n``` : Non-zero integer
+
+Returns a set of all positive divisors of ```n```. Credit to [this](https://stackoverflow.com/questions/171765/what-is-the-best-way-to-get-all-the-divisors-of-a-number) post.
+
+#### ```sum_divisors(n, x)```
+Parameters
+- ```n``` : Non-zero integer
+- ```x``` : Natural number
+
+Returns the sum of the positive divisors of ```n``` raised to the ```x```th power, i.e. ```sum_divisors(6, 2) = 1² + 2² + 3² + 6² = 50```.
