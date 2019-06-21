@@ -9,6 +9,8 @@ A quick note, the set of _natural numbers_ does not include the number 0.
 ### Generative Functions
 - [Pythagorean Triple](#pyth_tripleu-v)
 - [Primitive Pythagorean Triple](#prim_triples-t)
+- [Mersenne Number](#mersenne_numn)
+- [Mersenne Prime](#mersenne_primen)
 ### Congruences
 - [Linear Congruence](#lin_congruencea-b-m)
 - [Chinese Remainder Theorem](#chinese_remainderlin_cons)
@@ -17,6 +19,9 @@ A quick note, the set of _natural numbers_ does not include the number 0.
 - [Prime Factors](#prime_factorsnat)
 - [Positive Divisors](#divisorsn)
 - [Sum of Positive Divisors Function](#sum_divisorsn-x)
+### Tests on Compositeness and Primality
+- [Rabin-Miller Test for Composite Numbers](#rabin_millern-a2-t1)
+- [Trial Division](#trial_divisionn)
 
 
 
@@ -65,6 +70,18 @@ Parameters
 
 Returns a primitive Pythagorean triple, ```(a, b, c)```, with ```a``` odd and ```b``` even, of the form ```(st, (s² - t²)/2, (s² + t²)/2)```.
 
+#### ```mersenne_num(n)```
+Parameters:
+- ```n``` : Natural number
+
+Returns the ```n```th Mersenne number.
+
+#### ```mersenne_prime(n)```
+Parameters:
+- ```n``` : Natural number
+
+Returns the ```n```th Mersenne prime.
+
 
 
 ## Congruences
@@ -110,3 +127,24 @@ Parameters
 - ```x``` : Natural number
 
 Returns the sum of the positive divisors of ```n``` raised to the ```x```th power, i.e. ```sum_divisors(6, 2) = 1² + 2² + 3² + 6² = 50```.
+
+
+
+## Tests on Compositeness and Primality
+#### ```rabin_miller(n, a=2, t=1)```
+Parameters
+- ```n``` : Odd integer greater than or equal to 3.
+- ```a``` : Integer in the range [2, n-1]
+- ```t``` : Natural number
+
+Runs the test on ```n``` for compositeness ```t``` times. The base, ```a```, is randomly generated for each round of testing after the first.
+
+Returns ```True``` if ```n``` is composite. ```False``` indicates the test was inconclusive.
+
+#### ```trial_division(n)```
+Parameters
+- ```n``` : Natural number
+
+Checks to see if ```n``` is a prime by checking all possible divisors (from 2 to the square root of x).
+
+Returns ```True``` if ```n``` is a prime, and ```False``` otherwise.
