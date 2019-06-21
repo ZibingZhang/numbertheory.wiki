@@ -1,0 +1,7 @@
+- [Home](https://github.com/ZibingZhang/numbertheory/wiki)
+- [Documentation](https://github.com/ZibingZhang/numbertheory/wiki/Documentation)
+  - [Basic Funtions](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#basic-functions)
+  - [Generative Functions](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#generative-functions)
+  - [Congruences](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#congruences)
+  - [Divisors](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#divisors)
+  - [Tests on Compositeness and Primality](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#divisors)
