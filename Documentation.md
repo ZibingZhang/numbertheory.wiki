@@ -95,7 +95,7 @@ Returns ```x``` such that ```ax ≡ b (mod m)```.
 
 #### ```chinese_remainder(lin_cons)```
 Parameters
-- ```lin_cons``` : A non-empty list of tuples ```(b_i, m_i)``` where ```x ≡ b_i (mod m_i)```.
+- ```lin_cons``` : A non-empty list of tuples ```(b_i, m_i)``` where ```x ≡ b_i (mod m_i)```, the moduli are pairwise coprime, and all ```b_i``` are natural numbers.
 
 Returns a simultaneous solution ```x``` to the list of linear congruences.
 
