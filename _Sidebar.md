@@ -4,4 +4,4 @@
   - [Generative Functions](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#generative-functions)
   - [Congruences](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#congruences)
   - [Divisors](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#divisors)
-  - [Tests on Compositeness and Primality](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#divisors)
+  - [Tests on Composite and Prime Numbers](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#tests-on-composite-and-prime-numbers-1)
