@@ -94,7 +94,7 @@ Returns the ```n```th Mersenne prime.
 Parameters:
 - ```n``` : Natural number
 
-Returns a tuple of two non-negative numbers such that the sum of their squares is equal to the given natural number. If such a thing is not possible, then ```(-1, -1)``` is returned.
+Returns a tuple of two non-negative numbers such that the sum of their squares is equal to the given natural number. Such a tuple is not generally unique. If such a thing is not possible, then ```(-1, -1)``` is returned.
 
 
 
