@@ -27,9 +27,9 @@ We define the set of _natural numbers_ to be equivalent to the set of positive i
 - [Positive Divisors](#divisorsn)
 - [Sum of Positive Divisors Function](#sum_divisorsn-x)
 
-### [Tests on Compositeness and Primality](#tests-on-compositeness-and-primality-1)
+### [Tests on Composite and Prime Numbers](#tests-on-composite-and-prime-numbers-1)
 - [Rabin-Miller Test for Composite Numbers](#rabin_millern-a2-t1)
-- [Trial Division](#trial_divisionn)
+- [Trial Division Test for Prime Numbers](#trial_divisionn)
 
 
 
@@ -165,11 +165,11 @@ Returns the sum of the positive divisors of ```n``` raised to the ```x```th powe
 
 
 
-## [Tests on Compositeness and Primality](#documentation)
+## [Tests on Composite and Prime Numbers](#documentation)
 #### ```rabin_miller(n, a=2, t=1)```
 Parameters
 - ```n``` : Odd integer greater than or equal to 3.
-- ```a``` : Integer in the range [2, n-1]
+- ```a``` : Integer in the range [2, n-1].
 - ```t``` : Natural number
 
 Runs the test on ```n``` for compositeness ```t``` times. The base, ```a```, is randomly generated for each round of testing after the first.
@@ -180,6 +180,6 @@ Returns ```True``` if ```n``` is composite. ```False``` indicates the test was i
 Parameters
 - ```n``` : Natural number
 
-Checks to see if ```n``` is a prime by checking all possible divisors (from 2 to the square root of x).
+Checks to see if ```n``` is a prime by checking all possible divisors (from 2 up to and including the square root of x).
 
 Returns ```True``` if ```n``` is a prime, and ```False``` otherwise.
