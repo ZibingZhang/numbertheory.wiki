@@ -2,6 +2,6 @@
 - [Documentation](https://github.com/ZibingZhang/numbertheory/wiki/Documentation)
   - [Basic Funtions](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#basic-functions)
   - [Generative Functions](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#generative-functions)
-  - [Congruences](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#congruences)
+  - [Congruences](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#modular-arithmetic-1)
   - [Divisors](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#divisors)
   - [Tests on Composite and Prime Numbers](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#tests-on-composite-and-prime-numbers-1)
