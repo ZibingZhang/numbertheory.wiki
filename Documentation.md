@@ -19,8 +19,8 @@ We define the set of _natural numbers_ to be equivalent to the set of positive i
 - [Chinese Remainder Theorem](#chinese_remainderlin_cons)
 - [Inverse Modulo m](#inva-m)
 - [Multiplicative Order](#ordera-m)
-- [Legendre Symbol](#legendre_syma-p)
-- [Jacobi Symbol](#jacobi_syma-m)
+- [Legendre Symbol](#legendrea-p)
+- [Jacobi Symbol](#jacobia-m)
 
 ### [Divisors](#divisors-1)
 - [Prime Factors](#prime_factorsnat)
@@ -48,7 +48,7 @@ Parameters
 
 Returns the largest positive non-negative integer that divides both ```a``` and ```b```.
 
-#### ```extended_euclid(a, b)```
+#### ```xgcd(a, b)```
 Parameters
 - ```a``` : Integer
 - ```b``` : Integer
@@ -127,14 +127,14 @@ Parameters
 
 Returns the multiplicative order of ```a``` modulo ```m```. In other words, returns the smallest value ```e``` such that ```a^e = 1 (mod m)```.
 
-#### ```legendre_sym(a, p)```
+#### ```legendre(a, p)```
 Parameters
 - ```a``` : Non-zero integer
 - ```p``` : Odd prime
 
 Returns the Legendre symbol ```(a/p)```.
 
-#### ```jacobi_sym(a, m)```
+#### ```jacobi(a, m)```
 Parameters
 - ```a``` : Non-zero integer
 - ```m``` : Odd natural number
