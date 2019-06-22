@@ -1,31 +1,39 @@
 # Documentation
-A quick note, we define the set of _natural numbers_ to be equivalent to the set of positive integers.
+We define the set of _natural numbers_ to be equivalent to the set of positive integers.
 
-### Basic Functions
+### [Basic Functions](#basic-functions-1)
 - [Greatest Common Denominator](#gcda-b)
 - [Least Common Multiple](#lcma-b)
 - [Extended Euclidean Algorithm](#extended_euclida-b)
 - [Euler's Phi Function (Euler's Totient Function)](#eulers_phinat)
-### Generative Functions
+
+### [Generative Functions](#generative-functions-1)
 - [Pythagorean Triple](#pyth_tripleu-v)
 - [Primitive Pythagorean Triple](#prim_triples-t)
 - [Mersenne Number](#mersenne_numn)
 - [Mersenne Prime](#mersenne_primen)
-### Congruences
+- [Sum of Two Squares](#two_squaresn)
+
+### [Modular Arithmetic](#modular-arithmetic-1)
 - [Linear Congruence](#lin_congruencea-b-m)
 - [Chinese Remainder Theorem](#chinese_remainderlin_cons)
 - [Inverse Modulo m](#inva-m)
-### Divisors
+- [Multiplicative Order](#ordera-m)
+- [Legendre Symbol](#legendre_syma-p)
+- [Jacobi Symbol](#jacobi_syma-m)
+
+### [Divisors](#divisors-1)
 - [Prime Factors](#prime_factorsnat)
 - [Positive Divisors](#divisorsn)
 - [Sum of Positive Divisors Function](#sum_divisorsn-x)
-### Tests on Compositeness and Primality
+
+### [Tests on Compositeness and Primality](#tests-on-compositeness-and-primality-1)
 - [Rabin-Miller Test for Composite Numbers](#rabin_millern-a2-t1)
 - [Trial Division](#trial_divisionn)
 
 
 
-## Basic Functions
+## [Basic Functions](#documentation)
 #### ```gcd(a, b)```
 Parameters
 - ```a``` : Integer
@@ -55,7 +63,7 @@ Returns the number of positive integers not exceeding ```nat``` that are relativ
 
 
 
-## Generative Functions
+## [Generative Functions](#documentation)
 #### ```pyth_triple(u, v)```
 Parameters
 - ```u``` : Natural number greater than ```v```.
@@ -82,9 +90,15 @@ Parameters:
 
 Returns the ```n```th Mersenne prime.
 
+#### ```two_squares(n)```
+Parameters:
+- ```n``` : Natural number
+
+Returns a tuple of two non-negative numbers such that the sum of their squares is equal to the given natural number. If such a thing is not possible, then ```(-1, -1)``` is returned.
 
 
-## Congruences
+
+## [Modular Arithmetic](#documentation)
 #### ```lin_congruence(a, b, m)```
 Parameters
 - ```a``` : Integer
@@ -106,9 +120,30 @@ Parameters
 
 Returns the inverse of ```a``` modulo ```m```.
 
+#### ```order(a, m)```
+Parameters
+- ```a``` : Non-zero integer relatively prime to ```m```.
+- ```m``` : Natural number relatively prime to ```a```.
+
+Returns the multiplicative order of ```a``` modulo ```m```. In other words, returns the smallest value ```e``` such that ```a^e = 1 (mod m)```.
+
+#### ```legendre_sym(a, p)```
+Parameters
+- ```a``` : Non-zero integer
+- ```p``` : Odd prime
+
+Returns the Legendre symbol ```(a/p)```.
+
+#### ```jacobi_sym(a, m)```
+Parameters
+- ```a``` : Non-zero integer
+- ```m``` : Odd natural number
+
+Returns the Jacobi symbol ```(a/m)```.
 
 
-## Divisors
+
+## [Divisors](#documentation)
 #### ```prime_factors(nat)```
 Parameters
 - ```nat``` : Natural number
@@ -130,7 +165,7 @@ Returns the sum of the positive divisors of ```n``` raised to the ```x```th powe
 
 
 
-## Tests on Compositeness and Primality
+## [Tests on Compositeness and Primality](#documentation)
 #### ```rabin_miller(n, a=2, t=1)```
 Parameters
 - ```n``` : Odd integer greater than or equal to 3.
