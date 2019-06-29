@@ -6,6 +6,7 @@ We define the set of _natural numbers_ to be equivalent to the set of positive i
 - [Least Common Multiple](#inline-least-common-multiple)
 - [Extended Euclidean Algorithm](#inline-extended-euclidian-algorithm)
 - [Euler's Phi Function (Euler's Totient Function)](#inline-eulers-phi-function)
+- [Möbius Function](#inline-mobius-function)
 
 ### <a name="inline-section-generative-functions"></a> [Generative Functions](#inline-generative-functions)
 - [Pythagorean Triple](#inline-pythagorean-triple)
@@ -13,12 +14,15 @@ We define the set of _natural numbers_ to be equivalent to the set of positive i
 - [Mersenne Number](#inline-mersenne-number)
 - [Mersenne Prime](#inline-mersenne-prime)
 - [Sum of Two Squares](#inline-sum-of-two-squares)
+- [Square-Triangular Number](#inline-square-triangular-number)
+- [Polygonal Numbers](#inline-polygonal-numbers)
 
 ### <a name="inline-section-modular-arithmetic"></a> [Modular Arithmetic](#inline-modular-arithmetic)
 - [Linear Congruence](#inline-linear-congruence)
 - [Chinese Remainder Theorem](#inline-chinese-remainder-theorem)
 - [Inverse Modulo m](#inline-inverse-modulo-m)
 - [Multiplicative Order](#inline-multiplicative-order)
+- [Index (Discrete Logarithm)](#inline-index)
 - [Legendre Symbol](#inline-legendre-symbol)
 - [Jacobi Symbol](#inline-jacobi-symbol)
 
@@ -30,6 +34,10 @@ We define the set of _natural numbers_ to be equivalent to the set of positive i
 ### <a name="inline-section-tests-on-composite-and-prime-numbers"></a> [Tests on Composite and Prime Numbers](#inline-tests-on-composite-and-prime-numbers)
 - [Rabin-Miller Test for Composite Numbers](#inline-rabin-miller-test-for-composite-numbers)
 - [Trial Division Test for Prime Numbers](#inline-trial-division-test-for-prime-numbers)
+
+### <a name="inline-section-other"></a> [Other](#inline-other)
+- [Continued Fraction of Square Roots](#inline-continued-fraction-of-square-roots)
+- [Fundamental Solution of Pell's Equation](#inline-fundamental-solution-of-pells-equation)
 
 
 
@@ -60,6 +68,12 @@ Parameters
 - ```nat``` : Natural number
 
 Returns the number of positive integers not exceeding ```nat``` that are relatively prime to ```nat```.
+
+#### <a name="inline-mobius-function"></a> ```mobius(n)```
+Parameters
+- ```n``` : Natural number
+
+Returns the sum of the primitive ```n```th roots of unity.
 
 
 
@@ -96,6 +110,18 @@ Parameters:
 
 Returns a tuple of two non-negative numbers such that the sum of their squares is equal to the given natural number. Such a tuple is not generally unique. If such a thing is not possible, then ```(-1, -1)``` is returned.
 
+#### <a name="inline-square-triangular-number"></a> ```square_triangular(n)```
+Parameters:
+- ```n```: Non-negative integer
+
+Returns the ```n```th square triangular number, as well as the index of the triangular number and square number respectively.
+
+#### <a name="inline-polygonal-numbers"></a> ```triangular(n), square(n), pentagonal(n), hexagonal(n), heptagonal(n), octagonal(n), nonagonal(n), decagonal(n)```
+Parameters:
+- ```n```: Non-negative integer
+
+Returns the ```n```th polygonal number.
+
 
 
 ## <a name="inline-modular-arithmetic"></a> [Modular Arithmetic](#inline-section-modular-arithmetic)
@@ -126,6 +152,14 @@ Parameters
 - ```m``` : Natural number relatively prime to ```a```.
 
 Returns the multiplicative order of ```a``` modulo ```m```. In other words, returns the smallest value ```e``` such that ```a^e = 1 (mod m)```.
+
+#### <a name="inline-index"></a> ```ind(r, a, m)```
+Parameters:
+- ```r```: Primitive root of ```m```.
+- ```a```: Integer relatively prime to ```m```.
+- ```m```: Positive integer relatively prime to ```a```.
+
+Returns the lowest positive integer solution of the congruence ```r^x = a (mod m)```.
 
 #### <a name="inline-legendre-symbol"></a> ```legendre(a, p)```
 Parameters
@@ -183,3 +217,18 @@ Parameters
 Checks to see if ```n``` is a prime by checking all possible divisors (from 2 up to and including the square root of x).
 
 Returns ```True``` if ```n``` is a prime, and ```False``` otherwise.
+
+
+
+## <a name="inline-other"></a> [Other](#inline-section-other)
+#### <a name="inline-continued-fraction-of-square-roots"></a> ```sqrt_frac(n)```
+Parameters:
+- ```n```: Non-negative integer
+
+Returns the continued fraction representation of ```sqrt(d)``` in the form ```[i; a_1, a_2, ..., a_n]```.
+
+#### <a name="inline-fundamental-solution-of-pells-equation"></a> ```fundamental_pell(n)```
+Parameters:
+- ```d```: Non-square positive integer (greater than 1).
+
+Returns the fundamental solution to Pell's equation of the form ```x^2 - d*y^2 = 1```.
