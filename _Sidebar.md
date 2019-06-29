@@ -4,5 +4,5 @@
   - [Generative Functions](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#inline-section-generative-functions)
   - [Modular Arithmetic](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#inline-section-modular-arithmetic)
   - [Divisors](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#inline-section-divisors)
-  - [Tests on Composite and Prime Numbers](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#inline-section-tests-on-composite-and-prime-numbers-1)
+  - [Tests on Composite and Prime Numbers](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#inline-section-tests-on-composite-and-prime-numbers)
   - [Other](https://github.com/ZibingZhang/numbertheory/wiki/Documentation#inline-section-other)
